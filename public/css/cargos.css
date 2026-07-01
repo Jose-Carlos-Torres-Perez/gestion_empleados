@@ -1,0 +1,69 @@
+body{
+    display: grid;
+    margin: 0;
+    padding: 0;
+    width: 100vw;
+    place-content: center;
+}
+.tarjeta{
+    display: flex;
+    background-color: rgb(238, 232, 232);
+    margin: 10px;
+    justify-content: space-between;
+    width: 1280px;
+}
+#emcabezado{
+    background-color: rgb(32, 31, 31);
+    color: rgb(245, 241, 241);
+}
+.elemento{
+display: flex;
+justify-content:center;
+width: 400px;
+
+}
+.crud{
+    height: 25px;
+    border-radius: 5px;
+    border: 1px solid rgb(189, 177, 177);
+}
+#botones_crud{
+    
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+#detalle{
+    background-color: rgb(172, 245, 172);
+}
+
+#actualizar{
+    background-color: rgb(172, 179, 245);
+}
+#eliminar{
+    background-color: rgb(245, 172, 184);
+}
+#barra_navegacion{
+    display: flex;
+    background-color: aqua;
+    width: 1300px;
+    height: 50px;
+    gap: 10px;
+    
+}
+#logo{
+    width: 200px;
+    height: 50px;
+    background-color: bisque;
+}
+.opciones{
+    
+    display: flex;
+    width: 700px;
+    height: 50px;
+    background-color: bisque;
+    justify-content: space-between;
+    align-items: center;
+
+}

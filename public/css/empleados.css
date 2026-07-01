@@ -41,8 +41,10 @@ width: 200px;
 }
 #botones_crud{
     
-    justify-content: space-between;
+    justify-content: space-around;
     align-items: center;
+    width: 220px;
+    
 
 }
 

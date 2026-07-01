@@ -11,8 +11,11 @@
          </div>
 
     </section>
+    <section class="contenedor_general">
+
+    
     @foreach($cargos as $cargo)
-    @if( $cargo['id']===2)
+   
 
    <section class="tarjeta" >
     <div class="elemento">
@@ -28,5 +31,6 @@
    <button class="crud" id="eliminar">eliminar</button>
     </div>
    </section>
-    @endif
+
     @endforeach
+    </section>

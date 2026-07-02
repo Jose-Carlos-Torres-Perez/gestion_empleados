@@ -5,7 +5,7 @@ use Illuminate\Support\Facades\Route;
 use Monolog\Handler\RotatingFileHandler;
 
 Route::get('/', function () {
-    return view('welcome');
+    return view('login');
 });
 Route::get('/formulario_inicio',[UserController::class,'formulario_inicio']);
 

@@ -1,0 +1,56 @@
+body{
+    margin: 0;
+    padding: 0;
+    display: grid;
+    width: 100vw;
+    place-content: center;
+    height: 100vh;
+    place-content: center;
+    
+}
+.contenedor_formulario{
+    display: grid;
+    width: 380px;
+    place-content: center;
+    height: 400px;
+    
+    background-color: rgb(63, 59, 59);
+    justify-content: center;
+    border-radius: 15px;
+  
+    
+}
+#formulario_login{
+    width: 320px;
+    height: 330px;
+    display: flex;  
+    flex-direction: column;
+    justify-content: space-around;
+    
+    border-radius: 15px;
+    
+
+
+}
+
+.login{
+    width: 320px;
+    border-radius: 5px;
+    height: 30px;
+    text-align: center;
+    
+    
+}
+#btn_login{
+    
+    width: 100px;
+    height: 30px;
+}
+.txt_login{
+    color: rgb(245, 248, 250);
+    font-size: 15px;
+}
+#mensaje_confirmacion{
+    width: 320px;
+    text-align: center;
+}

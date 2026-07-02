@@ -24,6 +24,10 @@
     @endforeach
      @endif
 </section>
+ <section  id="agregar_empleado">
+       <a href="/formulario_empleado"><button id="btn_agregar_empleado">Agregar un empleado</button></a>
+
+    </section>
 <section class="tarjeta" id="emcabezado">
         <div class="elemento">
         <p>Nombres</p>
@@ -47,6 +51,7 @@
          </div>
 
     </section>
+   
     <section class="contenedor_general"> 
     @if(isset($cargo_id))
     @if($cargo_id!=0 )

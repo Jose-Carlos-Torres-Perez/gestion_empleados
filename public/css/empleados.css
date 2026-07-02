@@ -13,7 +13,7 @@ body{
 .tarjeta{
     display: flex;
     background-color: rgb(238, 232, 232);
-    margin: 10px;
+    margin: 4px;
     justify-content: space-between;
     width: 1280px;
 }
@@ -79,4 +79,17 @@ width: 200px;
     justify-content: space-between;
     align-items: center;
 
+}
+#agregar_empleado{
+    display: flex;
+    margin: 4px;
+    justify-content: end;
+    width: 1280px;
+}
+#btn_agregar_empleado{
+    background-color: rgb(9, 67, 90);
+    color: white;
+    border: none;
+    height: 30px;
+    border-radius: 7px;
 }

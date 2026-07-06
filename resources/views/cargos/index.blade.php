@@ -8,6 +8,19 @@
 </head>
 <body>
     
- @include('cargos.cargos')   
+ <section id="contenido">
+
+    <section>
+        @include('complementos.encabezado')
+        </section>
+
+    <section id="contenedor_datos">
+        @include('cargos.cargos')
+    </section>
+        
+
+    <section contenido>
+        @include('complementos.pie_pagina')
+    </section>  
 </body>
 </html>

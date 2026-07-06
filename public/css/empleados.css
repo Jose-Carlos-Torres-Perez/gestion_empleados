@@ -5,8 +5,22 @@ body{
     width: 100vw;
     place-content: center;
 }
-.contenedor_general{
+#contenido{
+display: flex;
+flex-direction: column;
 
+justify-content: space-between;
+height: 900px;
+}
+#contenedor_datos{
+display: grid;
+width: 100vw;
+place-content: center;
+
+}
+
+.contenedor_general{
+    height: 600px;
     max-height: 600px;
     overflow: auto;
 }

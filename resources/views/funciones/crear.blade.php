@@ -4,25 +4,23 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <link rel="stylesheet" href="{{asset('css/crear_empleado.css')}}">
 </head>
 <body>
-    <form action="/crear_funcion" method="post">
-         @csrf
-<select name="cargo_id" id="">
-@foreach($cargos as $cargo)
-<option value="{{$cargo['id']}}">{{$cargo['nombre_cargo']}}</option>
-@endforeach
-</select>
-    <input type="text" name="descripcion_funcion" placeholder="descripcion de la funcion ">
-<select name="estado" id="">
-    <option value="" selected disabled>seleccione un estado</option>
-    <option value="activo">Activo</option>
-    <option value="inactivo">Inactivo</option>
-</select>
+<section id="contenido">
 
+<section>
+@include('complementos.encabezado')
+</section>
 
-<button> Crear</button>
-</form>
+<section id="contenedor_datos">
+@include('funciones.formulario_funciones.formulario_funciones')
+</section>
+        
+
+<section contenido>
+@include('complementos.pie_pagina')
+</section>
     
 </body>
 </html>

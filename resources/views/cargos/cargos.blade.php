@@ -1,4 +1,7 @@
+    <section  id="agregar_empleado">
+       <a href="/formulario_cargo"><button id="btn_agregar_empleado">Agregar un cargo</button></a>
 
+    </section>
     <section class="tarjeta" id="emcabezado">
         <div class="elemento">
         <p>Nombre_cargos</p>

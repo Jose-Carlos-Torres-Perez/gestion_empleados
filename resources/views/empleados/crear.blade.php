@@ -7,30 +7,19 @@
     <link rel="stylesheet" href="{{asset('css/crear_empleado.css')}}">
 </head>
 <body>
-<section  class="contenedor_formulario">
-<form action="/crear_empleado" method="post">
+ <section id="contenido">
 
-<select name="cargo_id" class="login">
-<option value="" selected disabled>seleccione un cargo</option>
-@foreach ($cargos as $cargo)
+    <section>
+        @include('complementos.encabezado')
+        </section>
 
-<option value="{{$cargo['id']}}" > {{$cargo['nombre_cargo']}}</option>
-@endforeach
-</select>
-<input type="text" name="nombres" placeholder="nombres" class="login">
-<input type="text" name="apellidos" placeholder="apellidos" class="login">
-<input type="date" name="fecha_nacimiento" class="login">
-<input type="date" name="fecha_ingreso" class="login">
-<input type="number" name="salario" step="1000" min="0" max="1000000" placeholder="salario" class="login">
-<select name="estado" class="login">
-    <option value="" selected disabled>Estado </option>
-    <option value="activo">Activo</option>
-    <option value="inactivo">Inactivo</option>
-</select>
-<button>crear</button>
+<section id="contenedor_datos">
+@include('empleados.formulario_empleado.crear_empleado')
+</section>
+        
 
-
-</form>
+<section contenido>
+@include('complementos.pie_pagina')
 </section>
 </body>
 </html>

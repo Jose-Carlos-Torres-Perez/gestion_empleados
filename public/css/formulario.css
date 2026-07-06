@@ -1,33 +1,46 @@
 body{
     margin: 0;
-    padding: 0;
-    display: grid;
-    width: 100vw;
-    place-content: center;
-    height: 100vh;
-    place-content: center;
-    
+    padding: 0;  
+}
+#contenido{
+display: flex;
+flex-direction: column;
+
+justify-content: space-between;
+height: 900px;
+}
+#contenedor_datos{
+display: grid;
+width: 100vw;
+place-content: center;
+
+}
+input{
+    border: 1px solid gray;
+    text-align: center;
 }
 .contenedor_formulario{
     display: grid;
-    width: 380px;
+    width: 420px;
     place-content: center;
-    height: 400px;
+    height: 390px;
+    place-content: center;
     
-    background-color: rgb(63, 59, 59);
+    border: 1px solid gray;
     justify-content: center;
     border-radius: 15px;
+    box-shadow: 8px 8px 8px 1px rgba(55, 34, 238, 0.116);
   
     
 }
 #formulario_login{
     width: 320px;
-    height: 330px;
+    height: 270px;
     display: flex;  
     flex-direction: column;
     justify-content: space-around;
-    
     border-radius: 15px;
+
     
 
 
@@ -43,14 +56,39 @@ body{
 }
 #btn_login{
     
-    width: 100px;
-    height: 30px;
+    width: 130px;
+    height: 35px;
+    background-color: rgb(26, 32, 26);
+    border-radius: 5px;
+    color: white;
+    border: none;
 }
 .txt_login{
-    color: rgb(245, 248, 250);
+    color: rgb(16, 68, 33);
+    margin: 10px 0px;
     font-size: 15px;
+    width: 320px;
 }
 #mensaje_confirmacion{
-    width: 320px;
+    margin: 10px;
+    display: grid;
+    width: 420px;
+    place-content: center;
     text-align: center;
+    
+  
+}
+.txt_alerta{
+
+    color: rgb(206, 64, 64);
+}
+.conjunto{
+    width: 160px;
+    
+}
+.prueva{
+    text-align: center;
+    width: 320px;
+    margin: 7px 0px;
+    
 }

@@ -1,0 +1,33 @@
+
+body{
+    margin: 0;
+    padding: 0;
+}
+.contenedor_general{
+    height: 600px;
+    max-height: 600px;
+    overflow: auto;}
+
+    #contenedor_datos{
+display: grid;
+height: 600px;
+place-content: center;
+width: 100vw;
+
+place-content: center;
+
+
+}
+#elemento{
+    display: flex;
+    justify-content: space-around;
+    width: 100vw;
+}
+    .principal{
+        width: 430px;
+        height: 500px;
+        background-color: rgb(106, 110, 110);
+    }
+    .principal:hover{
+        transform: scale(1.1);
+    }

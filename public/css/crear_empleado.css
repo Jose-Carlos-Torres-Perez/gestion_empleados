@@ -1,35 +1,69 @@
 body{
     margin: 0;
     padding: 0;
-    display: grid;
-    width: 100vw;
-    place-content: center;
-    height: 100vh;
-    place-content: center;
     
+    
+    
+}
+select{
+    text-align: center;
+}
+input{
+    border: 1px solid gray;
+    text-align: center;
+}
+#contenido{
+display: flex;
+flex-direction: column;
+
+justify-content: space-between;
+height: 900px;
+}
+#contenedor_datos{
+display: grid;
+width: 100vw;
+place-content: center;
+
 }
 .contenedor_formulario{
     display: grid;
-    width: 380px;
+    width: 420px;
     place-content: center;
-    height: 400px;
-    
-    background-color: rgb(63, 59, 59);
+    height: 550px;
+    border: 1px solid gray;
     justify-content: center;
     border-radius: 15px;
+    box-shadow: 8px 8px 8px 1px rgba(55, 34, 238, 0.116);
   
     
 }
+.conjunto{
+    width: 160px;
+    margin: 5px;
+}
+.contenedor_elementos{
+    display: flex;
+    width: 320px;
+   
+
+}
 #formulario_login{
     width: 320px;
-    height: 330px;
+    height: 530px;
     display: flex;  
     flex-direction: column;
     justify-content: space-around;
     
-    border-radius: 15px;
     
-
+    border-radius: 15px; 
+}
+#combobox_estado{
+    
+    width: 153px;
+}
+#combobox_cargo{
+    height: 35px;
+    width: 325px;
 
 }
 
@@ -38,19 +72,43 @@ body{
     border-radius: 5px;
     height: 30px;
     text-align: center;
+    margin: 5px;
     
     
 }
 #btn_login{
     
-    width: 100px;
-    height: 30px;
+    width: 130px;
+    height: 35px;
+    margin: 20px;
+    border-radius: 5px;
+    background-color: rgb(90, 218, 132);
+    border: none;
 }
 .txt_login{
-    color: rgb(245, 248, 250);
+    color: rgb(16, 68, 33);
+    margin: 6px;
     font-size: 15px;
+    width: 320px;
+    
+
+}
+#txt{
+margin: 10px 0px;
 }
 #mensaje_confirmacion{
-    width: 320px;
+    width: 420px;
     text-align: center;
+    
+}
+
+.fechas{
+    height: 34px;
+    width: 150px;
+    border-radius: 5px;
+}
+#salario{
+    height: 30px;
+    width: 150px;
+    border-radius: 5px;
 }

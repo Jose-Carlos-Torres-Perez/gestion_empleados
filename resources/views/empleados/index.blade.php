@@ -8,14 +8,19 @@
      <link rel="stylesheet" href="{{ asset('css/empleados.css') }}">
 </head>
 <body>
-    <header>
-    @include ('complementos.header')
-    </header>
-    
-@include ('empleados.empleados')
+     <section id="contenido">
 
-<footer>
+    <section>
+        @include('complementos.encabezado')
+        </section>
 
-</footer>
+    <section id="contenedor_datos">
+        @include('empleados.empleados')
+    </section>
+        
+
+    <section contenido>
+        @include('complementos.pie_pagina')
+    </section>
 </body>
 </html>

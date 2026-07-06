@@ -77,7 +77,10 @@
     <div class="elemento" id="botones_crud">
    <button class="crud" id="detalle">detalle</button>
    <button class="crud" id="actualizar">actualizar</button>
+   <form action="/eliminar_empleado" method="post">
+    <input type="hidden" name="empleado_id" value="{{$empleado['id']}}">
    <button class="crud" id="eliminar">eliminar</button>
+   </form>
     </div>
    </section>
    
@@ -103,9 +106,13 @@
    </div>
    
     <div class="elemento" id="botones_crud">
+        
    <button class="crud" id="detalle">detalle</button>
    <button class="crud" id="actualizar">actualizar</button>
+   <form action="/eliminar_empleado" method="post">
+    <input type="hidden" name="empleado_id" value="{{$empleado['id']}}">
    <button class="crud" id="eliminar">eliminar</button>
+   </form>
     </div>
    </section>
    @endforeach
@@ -132,7 +139,10 @@
     <div class="elemento" id="botones_crud">
    <button class="crud" id="detalle">detalle</button>
    <button class="crud" id="actualizar">actualizar</button>
+   <form action="/eliminar_empleado" method="post">
+    <input type="hidden" name="empleado_id" value="{{$empleado['id']}}">
    <button class="crud" id="eliminar">eliminar</button>
+   </form>
     </div>
    </section>
    @endforeach
@@ -142,3 +152,7 @@
 
     
     </section>
+    @if(isset($mensaje))
+        <h1>hdhdhdhdh</h1>
+    @endif
+   

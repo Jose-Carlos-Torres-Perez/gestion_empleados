@@ -18,6 +18,7 @@ Route::post('/datos',[EmpleadoController::class,'datos']);
 Route::get('/formulario_empleado',[EmpleadoController::class,'formulario_empleado']);
 Route::post('/crear_empleado',[EmpleadoController::class,'crear_empleado']);
 Route::match(['get','post'],'/empleados',[EmpleadoController::class,'mostrar_empleados']);
+Route::post('/eliminar_empleado',[EmpleadoController::class,'eliminar_empleado']);
 
 
 

@@ -2,8 +2,11 @@
 
 namespace App\Http\Controllers;
 
+use Carbon\Traits\ToStringFormat;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Http;
+
+use function Laravel\Prompts\alert;
 
 class EmpleadoController extends Controller
 {
@@ -78,7 +81,25 @@ class EmpleadoController extends Controller
     }
     return view('empleados/index',['cargos'=>$cargos]);
     }
+}
+public function eliminar_empleado(Request $request){
+    $llave=session('token');
+    $empleado_id=$request->empleado_id;
+    
+    
+    $cargos=Http::withToken($llave)->acceptJson()->get('http://localhost:8000/api/cargos');
+    $empleados=Http::withToken($llave)->acceptJson()->get('http://localhost:8000/api/empleados');
+    
+    $endpoint='http://localhost:8000/api/empleados/'.$empleado_id;
+    http::withToken($llave)->delete($endpoint);
+   
+    
+        
+        return view('empleados/index',['cargos'=>$cargos->json(),'empleados'=>$empleados->json()]);
+    
 
     
+   
+
 }
 }
